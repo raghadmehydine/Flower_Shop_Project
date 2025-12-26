@@ -1,0 +1,102 @@
+body{
+    overflow:hidden;
+}
+
+.comments{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    overflow-y:hidden;
+    flex-direction:column;
+    padding:30px;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.3);
+    width:50%;
+}
+
+.first{
+    text-align:center;
+    margin-bottom:15px;
+    font-family:'Cinzel Decorative', serif;
+    font-size:20px;
+    font-weight:bold;
+    color:rgb(115, 115, 146);
+}
+
+.second{
+    margin-top:15px;
+    font-family:Gadugi;
+    font-size:16px;
+    line-height:30px;
+    font-weight:bold;
+}
+
+.third{
+    line-height:40px;
+    position: absolute;
+    left:70%;
+    top:15%;
+    width:50%;
+    height:75%;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.3);
+}
+
+.rate{
+    margin-bottom:15px;
+    font-family:'Cinzel Decorative', serif;
+    font-size:20px;
+    font-weight:bold;
+    color:rgb(115, 115, 146);
+}
+
+progress {
+    width:50%;
+    height:20px;
+    background-color: rgb(217, 220, 223);
+    border-radius:10px;
+    overflow: hidden;
+}
+
+.red::-webkit-progress-bar {
+    background-color: rgb(217, 220, 223);
+    border-radius: 10px;
+}
+
+.red::-webkit-progress-value {
+    background-color: red;
+}
+
+.blue::-webkit-progress-bar {
+    background-color: rgb(217, 220, 223);
+    border-radius: 10px;
+}
+
+.blue::-webkit-progress-value {
+    background-color: blue; 
+}
+
+.green::-webkit-progress-bar {
+    background-color: rgb(217, 220, 223);
+    border-radius: 10px;
+}
+
+.green::-webkit-progress-value {
+    background-color: green; 
+}
+
+.purple::-webkit-progress-bar {
+    background-color: rgb(217, 220, 223);
+    border-radius: 10px;
+}
+
+.purple::-webkit-progress-value {
+    background-color: purple; 
+}
+
+.pink::-webkit-progress-bar {
+    background-color: rgb(217, 220, 223);
+    border-radius: 10px;
+}
+
+.pink::-webkit-progress-value {
+    background-color: pink;
+}

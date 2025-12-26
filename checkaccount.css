@@ -1,0 +1,52 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow-y:scroll;
+    background-color:rgb(220, 220, 235);
+}
+
+header {
+    font-family: 'Cinzel Decorative', serif;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.check {
+    font-weight:bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    font-size:22px;
+    line-height: 80px;
+}
+
+table {
+    width: 100%;
+    margin: auto;
+}
+
+th {
+    text-align: left;
+    word-spacing: 10px;
+    font-size: 25px;
+    height: 50px;
+    width: 100px;
+    background-color:rgb(150, 150, 194);
+}
+
+td:nth-child(2) {
+    text-align: right;
+}
+
+button {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 15px;
+    height: 50px;
+    width: 150px;
+    background-color:rgb(150, 150, 194);
+}

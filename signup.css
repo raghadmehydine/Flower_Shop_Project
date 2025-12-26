@@ -1,0 +1,105 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.parent {
+    display: flex;
+    height: 100vh;
+    background-color: rgba(249, 212, 212, 0.3);
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.fchild {
+    width: 50%;
+    overflow: hidden;
+}
+
+.fchild img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.child {
+    width: 50%;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center; /* Centers the content horizontally */
+}
+
+table {
+    width: 100%;
+    border-spacing: 5px;
+    border-collapse: separate;
+}
+
+td {
+    width:500px;
+    padding: 3px 0;
+    text-align:center;
+    box-sizing: border-box;
+}
+
+.inputField {
+    width: 100%;
+    max-width: 300px;
+    height: 35px;
+    padding: 3px;
+    font-size: 14px;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    padding-left: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.text {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.button {
+    display:block;
+    margin: 20px auto;
+    width: 150px;
+    height: 35px;
+    padding: 5px;
+    font-family: 'Cinzel Decorative', serif;
+    background-color: rgba(225, 124, 90, 0.64);
+    border: none;
+    border-radius: 75px;
+    font-size: 18px;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+}
+
+.red {
+    color: red;
+    font-weight: bold;
+    font-size: 12px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.a1 {
+    color: black;
+    position: absolute;
+    font-weight: bold;
+    bottom: 20px;
+    right: 40px;
+}
+
+body {
+    margin: 0;
+}

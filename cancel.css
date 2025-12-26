@@ -1,0 +1,25 @@
+body{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+.cancel{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Cinzel Decorative', serif;
+    background-color: rgb(117, 80, 168);
+    height:60px;
+    font-weight:bold;
+}
+.red{
+    position:absolute;
+    top:60%;
+    left:51%;
+    transform: translate(-60%, -51%);
+    font-size:16px;
+    font-weight:bold;
+    color:red;
+}

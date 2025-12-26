@@ -1,0 +1,136 @@
+body{
+    display: flex; 
+    background-color:rgb(247, 247, 247);
+    overflow:hidden;
+}
+.div1 {
+width:14%;
+height:100%;
+background-color:rgb(214, 214, 244);
+border-radius: 10px;
+margin-top: 0px;
+padding:10px;
+line-height: 30px;
+}
+.a1{
+    text-decoration: none;
+    color:rgb(99, 62, 150);
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+}
+.a2{
+    text-decoration: none;  
+    color:rgb(99, 62, 150);
+     font-family: 'Cinzel Decorative', serif;
+     padding-left: 25px;
+}
+h3{
+    margin-top:15px;
+    margin-bottom:1px;
+}
+.header-container {
+    justify-content:space-between;
+    align-items: center; 
+    width: 100%;
+}
+.heading{
+    text-align:center;
+    font-size:18px;
+    text-transform: uppercase;
+    color:black;
+}
+.cart{
+    position:fixed;
+    top:10px;
+    right:30px;
+    z-index:1000;
+    background-color:rgb(214, 214, 244);
+    border-radius:50px;
+    padding:0px; 
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+    border:none;
+}
+.cart1{
+    border-radius:50px;
+    width:40px;
+    height:40px;
+    object-fit:contain;
+
+}
+.products {
+    height: 100vh; 
+    width:100vw;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .scroll-container {
+    overflow-y: scroll;
+    flex-grow: 1;
+  }
+
+.box-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+  }
+  .box {
+    box-shadow: 2px 2px 5px rgba(0, 0, 0,0.8);
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #fff;
+  }
+  
+  .box-left {
+    flex: 1;
+  }
+  
+  .box-right {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding:10px;
+  }
+.box img {
+    width:250px;
+    height:300px;
+    border-radius:8px;
+    object-fit:fixed;
+}
+
+.description {
+    margin-top: 10px;
+}
+
+.add {
+    margin-top:10px;
+}
+
+.b1{
+    border:none;
+    border-radius: 15px ;
+    background-color:rgb(214, 214, 244) ;
+    padding:5px;
+    width:150px;
+    font-family: 'Cinzel Decorative', serif;
+    font-weight: bold;
+    font-size:12px;
+    color:rgb(85, 81, 81); 
+}
+.design{
+    font-size:18px;
+    font-weight: bold;
+    word-spacing:5px;
+    margin-bottom:10px;
+    font-family:'Playfair Display,serif';
+}
+.price{
+        padding:8px;
+        margin-top:100px;
+        font-family: Algerian, sans-serif;
+        opacity:0.4;
+
+    }
